@@ -1,0 +1,31 @@
+{
+    "job_title": "Python Developer",
+    "company": "ABC Technologies",
+    "required_education": "B.E. / B.Tech in Computer Science or related field",
+    "experience_required": "1 year",
+    "required_skills": [
+        "Python",
+        "Django",
+        "Flask",
+        "MySQL",
+        "PostgreSQL",
+        "REST API"
+    ],
+    "preferred_skills": [
+        "Pandas",
+        "NumPy"
+    ],
+    "required_project_experience": [
+        "Web Application Development",
+        "Employee Management System"
+    ],
+    "responsibilities": [
+        "Develop and maintain applications using Python.",
+        "Build web applications using Django and Flask.",
+        "Design and manage databases using MySQL and PostgreSQL.",
+        "Develop and integrate REST APIs.",
+        "Use Pandas and NumPy for data processing.",
+        "Debug, test and maintain application functionality."
+    ],
+    "job_description": "\n    We are looking for a motivated Python Developer with\n    approximately 1 year of experience.\n\n    The candidate should have knowledge of Python programming,\n    Django, Flask, MySQL, PostgreSQL and REST API development.\n\n    Knowledge of Pandas and NumPy is preferred.\n\n    The candidate should have practical experience in developing\n    Python-based applications and working with databases.\n    "
+}

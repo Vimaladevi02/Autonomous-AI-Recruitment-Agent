@@ -1,0 +1,96 @@
+{
+    "dummy_resume_01_arun.pdf": {
+        "candidate_name": "Arun Kumar",
+        "email": "arun.kumar@example.com",
+        "phone": "9876543210",
+        "education": [
+            "B.Tech Information Technology, 2024"
+        ],
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "MySQL",
+            "REST API",
+            "Git",
+            "GitHub"
+        ],
+        "experience": "Fresher",
+        "projects": [
+            "Online Course Registration System using Spring Boot and MySQL."
+        ],
+        "certifications": [],
+        "summary": "Motivated Java Developer candidate with a background in B.Tech Information Technology, interested in building practical solutions and applying technical skills in a professional environment."
+    },
+    "dummy_resume_02_priya.pdf": {
+        "candidate_name": "Priya Sharma",
+        "email": "priya.sharma@example.com",
+        "phone": "9876543211",
+        "education": [
+            "B.E. Computer Science, 2023"
+        ],
+        "skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "MySQL",
+            "PostgreSQL",
+            "Pandas",
+            "NumPy",
+            "REST API"
+        ],
+        "experience": "1 year",
+        "projects": [
+            "Employee Management System using Django."
+        ],
+        "certifications": [],
+        "summary": "Motivated Python Developer candidate with a B.E. in Computer Science and 1 year of experience, skilled in Python, Django, Flask, and database technologies."
+    },
+    "dummy_resume_03_rahul.pdf": {
+        "candidate_name": "Rahul Verma",
+        "email": "rahul.verma@example.com",
+        "phone": "9876543212",
+        "education": [
+            "B.Tech Information Technology, 2024"
+        ],
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React.js",
+            "Bootstrap",
+            "Tailwind CSS",
+            "Git"
+        ],
+        "experience": "Fresher",
+        "projects": [
+            "E-Commerce Shopping Website using React.js."
+        ],
+        "certifications": [],
+        "summary": "Rahul Verma is a motivated Frontend Developer candidate and fresher with a B.Tech in Information Technology (2024), skilled in HTML, CSS, JavaScript, React.js, Bootstrap, Tailwind CSS, and Git, who has built an E-Commerce Shopping Website project using React.js."
+    },
+    "dummy_resume_04_sneha.pdf": {
+        "candidate_name": "Sneha Reddy",
+        "email": "sneha.reddy@example.com",
+        "phone": "9876543213",
+        "education": [
+            "B.Sc Statistics, 2023"
+        ],
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Pandas"
+        ],
+        "experience": "2 years",
+        "projects": [
+            "Sales Data Analysis and Business Dashboard"
+        ],
+        "certifications": [],
+        "summary": "Motivated Data Analyst with a background in B.Sc Statistics and 2 years of experience, skilled in Python, SQL, Excel, Power BI, Tableau, and Pandas."
+    }
+}

@@ -1,0 +1,152 @@
+[
+    {
+        "resume": "dummy_resume_02_priya.pdf",
+        "candidate_name": "Priya Sharma",
+        "skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "MySQL",
+            "PostgreSQL",
+            "Pandas",
+            "NumPy",
+            "REST API"
+        ],
+        "matched_required_skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "MySQL",
+            "PostgreSQL",
+            "REST API"
+        ],
+        "missing_required_skills": [],
+        "matched_preferred_skills": [
+            "Pandas",
+            "NumPy"
+        ],
+        "match_percentage": 100.0,
+        "interview_questions": [
+            "Explain your practical experience with Python.",
+            "Explain your practical experience with Django.",
+            "Explain your practical experience with Flask.",
+            "Explain your practical experience with MySQL.",
+            "Explain one technical project you developed.",
+            "What challenges did you face during project development?",
+            "How do you debug and troubleshoot Python applications?"
+        ]
+    },
+    {
+        "resume": "dummy_resume_01_arun.pdf",
+        "candidate_name": "Arun Kumar",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "MySQL",
+            "REST API",
+            "Git",
+            "GitHub"
+        ],
+        "matched_required_skills": [
+            "MySQL",
+            "REST API"
+        ],
+        "missing_required_skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "PostgreSQL"
+        ],
+        "matched_preferred_skills": [],
+        "match_percentage": 26.67,
+        "interview_questions": [
+            "Explain your practical experience with Java.",
+            "Explain your practical experience with Spring Boot.",
+            "Explain your practical experience with HTML.",
+            "Explain your practical experience with CSS.",
+            "What do you know about Python? How would you use it in a Python application?",
+            "What do you know about Django? How would you use it in a Python application?",
+            "What do you know about Flask? How would you use it in a Python application?",
+            "Explain one technical project you developed.",
+            "What challenges did you face during project development?",
+            "How do you debug and troubleshoot Python applications?"
+        ]
+    },
+    {
+        "resume": "dummy_resume_04_sneha.pdf",
+        "candidate_name": "Sneha Reddy",
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Pandas"
+        ],
+        "matched_required_skills": [
+            "Python"
+        ],
+        "missing_required_skills": [
+            "Django",
+            "Flask",
+            "MySQL",
+            "PostgreSQL",
+            "REST API"
+        ],
+        "matched_preferred_skills": [
+            "Pandas"
+        ],
+        "match_percentage": 23.33,
+        "interview_questions": [
+            "Explain your practical experience with Python.",
+            "Explain your practical experience with SQL.",
+            "Explain your practical experience with Excel.",
+            "Explain your practical experience with Power BI.",
+            "What do you know about Django? How would you use it in a Python application?",
+            "What do you know about Flask? How would you use it in a Python application?",
+            "What do you know about MySQL? How would you use it in a Python application?",
+            "Explain one technical project you developed.",
+            "What challenges did you face during project development?",
+            "How do you debug and troubleshoot Python applications?"
+        ]
+    },
+    {
+        "resume": "dummy_resume_03_rahul.pdf",
+        "candidate_name": "Rahul Verma",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React.js",
+            "Bootstrap",
+            "Tailwind CSS",
+            "Git"
+        ],
+        "matched_required_skills": [],
+        "missing_required_skills": [
+            "Python",
+            "Django",
+            "Flask",
+            "MySQL",
+            "PostgreSQL",
+            "REST API"
+        ],
+        "matched_preferred_skills": [],
+        "match_percentage": 0.0,
+        "interview_questions": [
+            "Explain your practical experience with HTML.",
+            "Explain your practical experience with CSS.",
+            "Explain your practical experience with JavaScript.",
+            "Explain your practical experience with React.js.",
+            "What do you know about Python? How would you use it in a Python application?",
+            "What do you know about Django? How would you use it in a Python application?",
+            "What do you know about Flask? How would you use it in a Python application?",
+            "Explain one technical project you developed.",
+            "What challenges did you face during project development?",
+            "How do you debug and troubleshoot Python applications?"
+        ]
+    }
+]
